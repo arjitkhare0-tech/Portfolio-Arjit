@@ -1,0 +1,69 @@
+ARJIT KHARE
+Python & Full-Stack Developer
+
+CONTACT
+Email: arjitkhare0@gmail.com
+LinkedIn: [Your LinkedIn Profile]
+GitHub: https://github.com/
+LeetCode: https://leetcode.com/u/ArjitKhare/
+
+SUMMARY
+B.Tech student specializing in AI & Data Science with expertise in Python, Full-Stack development, and Machine Learning. Passionate about building AI-powered solutions and scalable web applications.
+
+SKILLS
+
+Programming Languages
+- Python, C++, Java, JavaScript, SQL
+
+AI/ML Technologies
+- OpenCV, YOLO, LLMs, RAG, FAISS, Pandas, NumPy
+
+Web Development
+- Next.js, React, Node.js, Express, FastAPI, Tailwind CSS
+
+Databases
+- MongoDB, MySQL
+
+Tools & Platforms
+- Git, Docker, AWS, Postman, Figma
+
+PROJECTS
+
+AI Resume Intelligence Suite
+- LLM-powered resume analyzer with RAG implementation
+- FAISS embeddings for efficient similarity search
+- Interactive chatbot for resume queries
+- Tech Stack: Python, LLMs, RAG, FAISS, FastAPI, React
+
+FlowShield - Deep Packet Inspection Engine
+- C++ multi-threaded network analyzer
+- SNI extraction for advanced traffic monitoring
+- High-performance packet processing
+- Tech Stack: C++, Multi-threading, Network Programming, SNI
+
+Vision Traffic - AI Traffic System
+- Real-time traffic monitoring using YOLO and OpenCV
+- Vehicle detection and classification
+- Intelligent signal optimization algorithms
+- Tech Stack: Python, YOLO, OpenCV, Computer Vision
+
+EXPERIENCE
+
+AI & Data Science Developer | Remote | 2023 - Present
+- Developed AI-powered solutions using LLMs and RAG architectures
+- Built scalable web applications with MERN stack and FastAPI
+- Implemented computer vision systems using YOLO and OpenCV
+- Created efficient data processing pipelines with Pandas and NumPy
+- Deployed applications on AWS with Docker containerization
+
+EDUCATION
+B.Tech in AI & Data Science | [University Name] | [Year] - [Expected Year]
+
+CERTIFICATIONS
+[Relevant certifications if any]
+
+LANGUAGES
+English, Hindi [and any other languages]
+
+INTERESTS
+Artificial Intelligence, Machine Learning, Web Development, Competitive Programming
